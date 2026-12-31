@@ -1,0 +1,1 @@
+PDF files that content.json links to go in this folder.
